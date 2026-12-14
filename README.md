@@ -7,6 +7,8 @@
 ### 1. `Nord-Dark-Custom`
 纯正 Nord 深色冷调，高可读性、干净克制。
 
+![Nord-Dark-Custom Preview](./assets/nord-dark-custom.png)
+
 | 元素 | 色值 | 说明 |
 | --- | --- | --- |
 | 面板背景 | `#2e3440` | Nord0 深炭底 + 圆角 SVG |
@@ -17,6 +19,8 @@
 
 ### 2. `Dracula-Dark-Custom`
 正统 Dracula 深灰紫底 + 荧光绿选中态，极客感拉满且不刺眼。
+
+![Dracula-Dark-Custom Preview](./assets/dracula-dark-custom.png)
 
 | 元素 | 色值 | 说明 |
 | --- | --- | --- |
